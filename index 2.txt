@@ -1,0 +1,34 @@
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-panel">
+      <h2>Let's Build Something Smart.</h2>
+      <p>
+        I'm open to remote opportunities, collaborations and
+        AI automation projects. Feel free to reach out.
+      </p>
+
+      <div class="skills" style="justify-content:center; margin:25px 0;">
+        <a class="skill" href="mailto:ohanyerejude009@gmail.com">
+          ✉ Email: ohanyerejude009@gmail.com
+        </a>
+
+        <a class="skill"
+           href="https://wa.me/2349074847564"
+           target="_blank" rel="noopener">
+          WhatsApp: 09074847564
+        </a>
+
+        <a class="skill" href="tel:+2347072339184">
+          Call: 07072339184
+        </a>
+      </div>
+
+      <a class="button"
+         href="https://wa.me/2349074847564"
+         target="_blank" rel="noopener">
+        Message Me on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
